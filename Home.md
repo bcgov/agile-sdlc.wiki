@@ -60,57 +60,61 @@ For the Organization as well as the Product team. Separate assessment of the mat
 
 # Concept Phase: Pre-Project Planning
 ## Conduct a Lean startup project
-**Purpose:** Use this activity as a guide for lean product design, definition of success metrics, conduct the first few iterations of your product development, and determine the "go/no-go" exit points. 
+### Purpose   
+Use this activity as a guide for lean product design, definition of success metrics, conduct the first few iterations of your product development, and determine the "go/no-go" exit points. 
 see: [The Lean Startup](http://theleanstartup.com/)  
 
-**Outcome:** To define the business opportunity and quickly produce something of value
+#### Lean Product Design
+* [Value Stream Map](https://en.wikipedia.org/wiki/Value_stream_mapping),    
+* User Research 
+* Business Design  
+* Value Proposition
 
-**Lean Product Design:**
-* [Value Stream Map](https://en.wikipedia.org/wiki/Value_stream_mapping),  
-* [5S Plan](https://en.wikipedia.org/wiki/5S_(methodology)),  
-* Research Plan,  
-* Business Design Canvas,  
-* User Personas,  
-* Value Proposition Canvas,  
-* Journey Map (_evaluation of a process_) 
-
-**Success Metrics:**
+#### Success Metrics
 * Behavioural Insights
 * Continuous Improvement Target (nudges)  
 * Metrics for measuring success  
 * Analytics
 
-**First Iterations:**
+#### First Iterations
 * Scrum Team Building
 * Scrum Sprints
-* MVP / Highest Value Delivery
-* Roadmap of releases / epics
+* Produce an MVP / Highest Value Delivery
+* Plan your releases / epics
 
-**Go/No-Go Planning:**
+#### Go/No-Go Planning
 * Events the allow you to pivot and refocus
 * Decide early to stop building the wrong thing
 
+### Outcome
+To define the business opportunity and quickly produce something of value
 
-**Tools:**
-* Options   
-* Paper Prototype Design with users   
-* Iterate the Prototype and create a Backlog of User Stories   
-* Feasibility  
+### Tools  
+* [5S Plan](https://en.wikipedia.org/wiki/5S_(methodology)),   
+* Paper or digital mockups
+* User Stories
+* Journey Map
+* Personas
+* Research Plan
+* Scrum Ceremonies
+* Product Backlog
+* Issue Tracker
+* Project Principles  
+* Product Roadmap  
 
 # Inception / Warm Up Phase: Project Initiation
 ## Project Sponsorship
 Purpose: <tbd>  
-- Garnering Project Support  
-- Project Funding  
-- Start Building the Team    
+* Garnering project support  
+* Project funding  
+* Form the Agile team    
 
 ## Agile DevOps Processes and Tools
 Purpose: <tbd>  
 **Artefacts:**
-- Establish Team Collaboration channels (e.g. Slack channel on https://devopspathfinder.gov.bc.ca)
-- Set up Documentation Repository (e.g. Public: Github Wiki on your code repository, Private: Confluence, SharePoint)  
-> Project Principles  
-> Project Roadmap  
+* Establish Team Collaboration channels (e.g. Slack channel on https://devopspathfinder.gov.bc.ca)
+* Set up Documentation Repository (e.g. Public: Github Wiki on your code repository, Private: Confluence, SharePoint)  
+
 
 ## Determine the initial architecture
 Purpose: <tbd>  
