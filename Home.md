@@ -20,7 +20,7 @@ This guide intends to provide the following functionality:
 ||Find advice on where in the development of your product you may benefit from the use of a methodology|
 ||Identify the purposes for using the various activities in a methodology and what you can achieve or produce from it|
 ||Visualize the link between methodologies (e.g. Service Design, Behavioural Insights, Lean, Scrum)  and the various phases of the agile development life cycle|
-||Match the right operational method for how to best achieve a desired outcome|
+||Make sure you are using processes that are leading you to successful goals (Match the right operational method for how to best achieve a desired outcome) i.e. do things that work|
 |_Process_|While there is value in a flexible process, teams should have access to best practice information or successful project examples that can help them decide what to do first|
 ||Describe the sequence of activities in agile product development|
 ||Suggest templates, tools, processes, and standards that can support the production of valuable working code|
@@ -34,6 +34,7 @@ This guide should support your efforts to:
 * Make transparent the approach for implementing Agile Development projects
 
 ### Maturity Framework
+For the Organization as well as the Product team. Separate assessment of the maturity will help.
 |Level|3 Advanced|2 Mature|1 Evolving|0 Basic|-1 :( |
 |---|---|---|---|---|---|
 |Backlog||||||
