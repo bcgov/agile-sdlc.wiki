@@ -32,9 +32,11 @@ This guide should support your efforts to:
 * Speed up the time for on-boarding new team members
 * Enable the team to achieve the desired the level of discipline
 * Make transparent the approach for implementing Agile Development projects
+* Support the hypothesis and experimentation to evolve the approach for implementing your agile project
 
 ### Maturity Framework
-For the Organization as well as the Product team. Separate assessment of the maturity will help.
+For the Organization as well as the Product team. Separate assessment of the maturity will help.  
+
 |Level|3 Advanced|2 Mature|1 Evolving|0 Basic|-1 :( |
 |---|---|---|---|---|---|
 |Backlog||||||
