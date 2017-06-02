@@ -12,8 +12,8 @@ This guide intends to provide the following functionality:
 ||Identify the purposes for using the various activities in a methodology and what you can achieve or produce from it|
 ||Visualize the link between methodologies (e.g. Service Design, Behavioural Insights, Lean, Scrum)  and the various phases of the agile development life cycle|
 ||Match the right operational method for how to best achieve a desired outcome|
-|_Process_|While there is value in being able to do things in any order your team may want to do them in, certain steps if done first will help inform the team and establish guiding facts that future efforts will benefit from. |
-||Describe the sequence of activities in agile product development |
+|_Process_|While there is value in a flexible process, teams should have access to best practice information or successful project examples that can help them decide what to do first|
+||Describe the sequence of activities in agile product development|
 ||Suggest templates, tools, processes, and standards that can support the production of valuable working code|
 ||Demonstrate the alignment of various artefacts to the outcome required by the project|
 
