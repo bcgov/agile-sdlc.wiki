@@ -66,7 +66,7 @@ For the Organization as well as the Product team. Separate assessment of the mat
 To research the user journey towards a given outcome, examining both digital and non-digital touch points.  
 Please review to the BC Government Service Design website: <www.gov.bc.ca/servicedesign/>  
 Outputs from these activities may be used to work on a digital service or do a Lean start-up.
-![Service-Design](https://github.com/bcgov/agile-sdlc/blob/master/images/Service-Design.JPG)
+![Service-Design](https://github.com/bcgov/agile-sdlc/blob/master/images/Service-Design.JPG)  
 
 ## Behavioural Insights
 There are trained staff who can assist in conduct specific behavioural research to identify opportunities to improve services through various behavioural modification techniques and monitor the improvements.
