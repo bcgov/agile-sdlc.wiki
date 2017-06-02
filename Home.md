@@ -9,6 +9,12 @@ The purpose of the this wiki is not to recreate the many good sources of documen
 |[18f](https://18f.gsa.gov/how-we-work/)|deliver efficient, easy-to-use digital services|US Government|
 |[NRS SDLC Standards](http://www2.gov.bc.ca/gov/content/governments/services-for-government/policies-procedures/im-it-standards/ministry-standards/nrs-system-development-life-cycle/nrs-standards-inventory)|Waterfall SDLC Standards|BC Government - CSNR|
 |[18 Criteria for digital services](https://www.gov.uk/service-manual/service-standard)|A digital service standard|UK Government|
+|[Innovators Toolkit](http://agile-guide.pathfinder.bcgov/)|An Open Source Project for Digital Service teams|BC Government - DevExchange|
+|[The Lean Startup](http://theleanstartup.com/)|learn more quickly what works, and discard what doesn't|theleanstartup.com|
+|[SAFe](http://www.scaledagileframework.com/)|Scaled Agile Framework|Scaled Agile Inc.|
+|[DAD](http://www.disciplinedagiledelivery.com/start-here/)|Disciplined Agile Delivery - A process decision framework|www.disciplinedagiledelivery.com|
+|[LeSS](https://less.works/less/framework/index.html)|A framework for how to scale Scrum|The LeSS Company B.V.|
+
 
 This guide intends to provide the following functionality:  
 
@@ -19,7 +25,7 @@ This guide intends to provide the following functionality:
 ||Maturity Assessment of the organization and the product team|
 ||Find advice on where in the development of your product you may benefit from the use of a methodology|
 ||Identify the purposes for using the various activities in a methodology and what you can achieve or produce from it|
-||Visualize the link between methodologies (e.g. Service Design, Behavioural Insights, Lean, Scrum)  and the various phases of the agile development life cycle|
+||Visualize the link between methodologies (e.g. Service Design, Behavioural Insights, Lean Startup, Scrum, Roadmapping)  and the various phases of the agile development life cycle|
 ||Make sure you are using processes that are leading you to successful goals (Match the right operational method for how to best achieve a desired outcome) i.e. do things that work|
 |_Process_|While there is value in a flexible process, teams should have access to best practice information or successful project examples that can help them decide what to do first|
 ||Describe the sequence of activities in agile product development|
@@ -62,8 +68,9 @@ The follow artefacts can be used to assist you in achieving the purpose of this 
 > Value Proposition Canvas,  
 > Journey Map (_evaluation of a process_)
 
-### Conduct a Lean project
+### Conduct a Lean startup project
 Purpose: <tbd>
+see: [The Lean Startup](http://theleanstartup.com/)
 **Artefacts:**
 > [Value Stream Map](https://en.wikipedia.org/wiki/Value_stream_mapping),  
 > [5S Plan](https://en.wikipedia.org/wiki/5S_(methodology)),  
