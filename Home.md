@@ -16,6 +16,7 @@ This guide intends to provide the following functionality:
 | --- | --- |  
 |_Project Context_|Give context to your development team for how you are implementing agile for your project|    
 |_Toolkit_|There are tools that can be used to produce better project outcomes. Learning how, when, where and why to use them will help your team mature and be successful.|
+||Maturity Assessment of the organization and the product team|
 ||Find advice on where in the development of your product you may benefit from the use of a methodology|
 ||Identify the purposes for using the various activities in a methodology and what you can achieve or produce from it|
 ||Visualize the link between methodologies (e.g. Service Design, Behavioural Insights, Lean, Scrum)  and the various phases of the agile development life cycle|
