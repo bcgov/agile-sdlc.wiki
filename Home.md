@@ -8,6 +8,7 @@ There's lots to read. Here's a few good places to start
 
 |Name|Purpose|Source|
 |---|---|---|
+|[Service Design](http://www2.gov.bc.ca/gov/content?id=4FB03369094247EF850BEFF8EFB201B3)|Service Design Playbook, Phases, Methods and Tools|BC Government - GCPE|
 |[18f](https://18f.gsa.gov/how-we-work/)|deliver efficient, easy-to-use digital services|US Government|
 |[NRS SDLC Standards](http://www2.gov.bc.ca/gov/content/governments/services-for-government/policies-procedures/im-it-standards/ministry-standards/nrs-system-development-life-cycle/nrs-standards-inventory)|Traditional SDLC Standards|BC Government - CSNR|
 |[18 Criteria for digital services](https://www.gov.uk/service-manual/service-standard)|A digital service standard|UK Government|
