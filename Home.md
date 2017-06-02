@@ -11,6 +11,7 @@ There's lots to read. Here's a few good places to start
 |[18f](https://18f.gsa.gov/how-we-work/)|deliver efficient, easy-to-use digital services|US Government|
 |[NRS SDLC Standards](http://www2.gov.bc.ca/gov/content/governments/services-for-government/policies-procedures/im-it-standards/ministry-standards/nrs-system-development-life-cycle/nrs-standards-inventory)|Traditional SDLC Standards|BC Government - CSNR|
 |[18 Criteria for digital services](https://www.gov.uk/service-manual/service-standard)|A digital service standard|UK Government|
+|[Operational Agile Guides](https://www.gov.uk/service-manual/communities/agile-delivery-community#agile-in-the-service-manual)|best practice for delivering government services in an agile way|UK Government|
 |[Innovators Toolkit](http://agile-guide.pathfinder.bcgov/)|An Open Source Project for Digital Service teams|BC Government - DevExchange|
 |[The Lean Startup](http://theleanstartup.com/)|learn more quickly what works, and discard what doesn't|theleanstartup.com|
 |[SAFe](http://www.scaledagileframework.com/)|Scaled Agile Framework|Scaled Agile Inc.|
@@ -148,12 +149,14 @@ Purpose: <tbd>
 | Schema Spy | Graphical inspection of the physical database as implemented |
 
 ## Estimate
-Purpose: <tbd>  
-**Artefacts:**
-> Backlog of User Stories with story points  
-> An initial range estimate of team velocity     
-> Burn down chart using the gross and net velocity to give a date range
-> Time, Budget and Scope report capability
+### Purpose  
+* To refine the Roadmap timelines 
+* Be able to report on changes to Scope and/or Budget  
+* Understand the definition of done
+### Tools  
+* Backlog of User Stories with story points  
+* An initial range estimate of team velocity     
+* Burn down chart using the gross and net velocity to give a date range  
 
 # Construction Iterations
 ## Requirements, Design, Development and Testing
