@@ -10,8 +10,8 @@ This guide intends to provide the following functionality:
 |_Toolkit_|There are tools that can be used to produce better project outcomes. Learning how, when, where and why to use them will help your team mature and be successful.|
 ||Find advice on where in the development of your product you may benefit from the use of a methodology|
 ||Identify the purposes for using the various activities in a methodology and what you can achieve or produce from it|
-||Visualize the link between methodologies and the various phases of the agile development life cycle|
-||Match method operations to desired outcomes|
+||Visualize the link between methodologies (e.g. Service Design, Behavioural Insights, Lean, Scrum)  and the various phases of the agile development life cycle|
+||Match the right operational method for how to best achieve a desired outcome|
 |_Process_|While there is value in being able to do things in any order your team may want to do them in, certain steps if done first will help inform the team and establish guiding facts that future efforts will benefit from. |
 ||Describe the sequence of activities in agile product development |
 ||Suggest templates, tools, processes, and standards that can support the production of valuable working code|
@@ -19,10 +19,10 @@ This guide intends to provide the following functionality:
 
 ## Behavioural Changes
 This guide should support your efforts to:
-* Improve the maturity of your team in the discipline of Agile, Scrum and Continuous Service Improvement
+* Improve the maturity of your team in Continuous Service Improvement
 * Speed up the time for on-boarding new team members
-* Increase the level of discipline in adherence to Scrum
-* Make transparency the roadmap for implementing Agile Development projects
+* Enable the team to achieve the desired the level of discipline
+* Make transparent the approach for implementing Agile Development projects
 
 ### Maturity Framework
 |Level|3 Advanced|2 Mature|1 Evolving|0 Basic|-1 :( |
@@ -136,8 +136,8 @@ Purpose: <tbd>
 > Behavior Driven Development (BDD) Scenarios, (Tests)  
 > Automated Code Generation (CRUD operations for all data objects, API to calls on the CRUD operations, Physical Database Models),  
 > Custom API Specification & System Functions development,  
-> Integration Tests,  
-> Functional BDD tests  
+> Integration Tests (ensure that APIs function) 
+> Behaviour Driven Design (producing functional tests before designing the system)
 
 
 Reference Materials: 
