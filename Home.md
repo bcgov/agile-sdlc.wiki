@@ -4,10 +4,12 @@ _A Guided Approach for DevOps Teams_
 # Purpose
 The purpose of the this wiki is not to recreate the many good sources of documentation on the various aspects of Agile development. Rather it is meant to answer the many questions that a new DevOps team will have as the make the transition from doing traditional waterfall projects over to an agile approach. 
 ## Background Material
+There's lots to read. Here's a few good places to start
+
 |Name|Purpose|Source|
 |---|---|---|
 |[18f](https://18f.gsa.gov/how-we-work/)|deliver efficient, easy-to-use digital services|US Government|
-|[NRS SDLC Standards](http://www2.gov.bc.ca/gov/content/governments/services-for-government/policies-procedures/im-it-standards/ministry-standards/nrs-system-development-life-cycle/nrs-standards-inventory)|Waterfall SDLC Standards|BC Government - CSNR|
+|[NRS SDLC Standards](http://www2.gov.bc.ca/gov/content/governments/services-for-government/policies-procedures/im-it-standards/ministry-standards/nrs-system-development-life-cycle/nrs-standards-inventory)|Traditional SDLC Standards|BC Government - CSNR|
 |[18 Criteria for digital services](https://www.gov.uk/service-manual/service-standard)|A digital service standard|UK Government|
 |[Innovators Toolkit](http://agile-guide.pathfinder.bcgov/)|An Open Source Project for Digital Service teams|BC Government - DevExchange|
 |[The Lean Startup](http://theleanstartup.com/)|learn more quickly what works, and discard what doesn't|theleanstartup.com|
@@ -57,38 +59,43 @@ For the Organization as well as the Product team. Separate assessment of the mat
 |Lean||||||
 
 # Concept Phase: Pre-Project Planning
-## Define Business Opportunity
-### Service Design
-Purpose: to conduct research with users about their services
-**Artefacts:** 
-The follow artefacts can be used to assist you in achieving the purpose of this activity
-> Research Plan
-> Business Design Canvas,  
-> User Personas,  
-> Value Proposition Canvas,  
-> Journey Map (_evaluation of a process_)
+## Conduct a Lean startup project
+**Purpose:** Use this activity as a guide for lean product design, definition of success metrics, conduct the first few iterations of your product development, and determine the "go/no-go" exit points. 
+see: [The Lean Startup](http://theleanstartup.com/)  
 
-### Conduct a Lean startup project
-Purpose: <tbd>
-see: [The Lean Startup](http://theleanstartup.com/)
-**Artefacts:**
-> [Value Stream Map](https://en.wikipedia.org/wiki/Value_stream_mapping),  
-> [5S Plan](https://en.wikipedia.org/wiki/5S_(methodology)),  
-> Continuous Improvement Target,   
-> Metrics for measuring success  
+**Outcome:** To define the business opportunity and quickly produce something of value
 
-### Behavioural Insights
-Purpose: <tbd>  
-**Artefacts:**
-> Empirical evidence for change
+**Lean Product Design:**
+* [Value Stream Map](https://en.wikipedia.org/wiki/Value_stream_mapping),  
+* [5S Plan](https://en.wikipedia.org/wiki/5S_(methodology)),  
+* Research Plan,  
+* Business Design Canvas,  
+* User Personas,  
+* Value Proposition Canvas,  
+* Journey Map (_evaluation of a process_) 
 
-## Solution Ideation
-Purpose: <tbd>  
-**Artefacts:**
-> Options   
-> Paper Prototype Design with users   
-> Iterate the Prototype and create a Backlog of User Stories   
-> Feasibility  
+**Success Metrics:**
+* Behavioural Insights
+* Continuous Improvement Target (nudges)  
+* Metrics for measuring success  
+* Analytics
+
+**First Iterations:**
+* Scrum Team Building
+* Scrum Sprints
+* MVP / Highest Value Delivery
+* Roadmap of releases / epics
+
+**Go/No-Go Planning:**
+* Events the allow you to pivot and refocus
+* Decide early to stop building the wrong thing
+
+
+**Tools:**
+* Options   
+* Paper Prototype Design with users   
+* Iterate the Prototype and create a Backlog of User Stories   
+* Feasibility  
 
 # Inception / Warm Up Phase: Project Initiation
 ## Project Sponsorship
