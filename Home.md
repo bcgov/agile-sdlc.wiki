@@ -18,6 +18,7 @@ There's lots to read. Here's a few good places to start
 |[SAFe](http://www.scaledagileframework.com/)|Scaled Agile Framework|Scaled Agile Inc.|
 |[DAD](http://www.disciplinedagiledelivery.com/start-here/)|Disciplined Agile Delivery - A process decision framework|www.disciplinedagiledelivery.com|
 |[LeSS](https://less.works/less/framework/index.html)|A framework for how to scale Scrum|The LeSS Company B.V.|
+|[Agile Lifecycle](http://www.ambysoft.com/essays/agileLifecycle.html)|How the Agile Manifesto, Test-Driven Design (TDD), database refactoring, and agile change management all fit together|Scott W. Ambler|
 
 
 This guide intends to provide the following functionality:  
@@ -172,21 +173,27 @@ Purpose: <tbd>
 
 # Construction Iterations
 ## Requirements, Design, Development and Testing
-Purpose: <tbd>  
-**Artefacts:**
-> Low Fidelity Mockups for rapid user feedback and design,  
-> High Fidelity Mockups to clarify the Definition of Done for a feature,  
-> Description of the Data, logical data model,  
-> Data Model Development (Spreadsheet for logical model),  
-> Behavior Driven Development (BDD) Scenarios, (Tests)  
-> Automated Code Generation (CRUD operations for all data objects, API to calls on the CRUD operations, Physical Database Models),  
-> Custom API Specification & System Functions development,  
-> Integration Tests (ensure that APIs function) 
-> Behaviour Driven Design (producing functional tests before designing the system)
+### Purpose
+To 
+  
+### Tools
+* [Behavior Driven Development](https://en.wikipedia.org/wiki/Behavior-driven_development) 
+* Low Fidelity Mockups for rapid user feedback and design  
+* Description of the Data, logical data model  
+* High Fidelity Mockups to clarify the Definition of Done for a feature  
+* Data Model Development (Spreadsheet for logical model)  
+* Behavior Driven Development (BDD) Scenarios, (Tests)  
+* Automated Code Generation
+     - CRUD operations for all data objects  
+     - API to calls on the CRUD operations  
+     - Physical Database Models  
+* Custom API Specification & System Functions development  
+* Automated Integration Tests (ensure that APIs function)  
+* Functional Tests  
 
 
 Reference Materials: 
-1. http://www.scaledagileframework.com/
-2. http://www.ambysoft.com/essays/agileLifecycle.html
+
+2. 
 3. [[Agile-Resources]]
 
