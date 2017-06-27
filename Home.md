@@ -1,8 +1,10 @@
 **_\[DRAFT\]_**
-_A Guided Approach for DevOps Teams_
+_A Guided Approach for Agile Development Teams_
 
 # Purpose
-The purpose of the this wiki is not to recreate the many good sources of documentation on the various aspects of Agile development. Rather it is meant to answer the many questions that a new DevOps team will have as the make the transition from doing traditional waterfall projects over to an agile approach. 
+The purpose of the this wiki is not to recreate the many good sources of documentation on the various aspects of Agile development. Rather it is meant to answer the many questions that a new Agile Development team will have as the make the transition from doing traditional waterfall projects over to an agile approach.  
+> [[Team self assessment questions|agile-sdlc-questions]]
+
 ## Background Material
 There's lots to read. Here's a few good places to start
 
