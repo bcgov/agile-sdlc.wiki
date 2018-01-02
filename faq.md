@@ -1,8 +1,8 @@
 # Agile and DevOps FAQs
-1.	**Where are you (CSI Lab Teams) capturing the best practices learning?  Is there something like a wiki?**
-'Each team is working with a level of autonomy but with the understanding that collaboration between teams is critical to the success of whole thing.  Best practices and learnings are discussed regularly and shared across teams. Lessons learned result in better teams, and those lessons filter up in the Guild meetings (scrum master guild, UX guild, etc.)  
+1.	**Where are you (CSI Lab Teams) capturing the best practices learning?  Is there something like a wiki?**  
+`Each team is working with a level of autonomy but with the understanding that collaboration between teams is critical to the success of whole thing.  Best practices and learnings are discussed regularly and shared across teams. Lessons learned result in better teams, and those lessons filter up in the Guild meetings (scrum master guild, UX guild, etc.)  
 When looking to solve a problem or answer a question about what direction to take, teams will frequently begin by sending out a message to all the CSI Lab teams or asking other members of their Guild what they have done. Collaborative communication tools like Slack are currently being used for this purpose.   
-Each Github Repo within the BCGov comes with a wiki that teams may choose to use as a place to store information about their best practices and learnings.'   
+Each Github Repo within the BCGov comes with a wiki that teams may choose to use as a place to store information about their best practices and learnings.`   
 These wiki sites are experimenting with various approaches for sharing this information:
 •	https://github.com/bcgov/tfrs/wiki/
 •	https://github.com/bcgov/gwells/wiki/  
