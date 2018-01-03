@@ -30,6 +30,7 @@ The Scrum and the DevOps environment that has been implemented and supported in 
 To give you an idea of the documentation that is required in order to be successful in delivering working software every two weeks, I have compiled the follow list of artifacts, documentation, metrics and deliverables that are regularly produced, maintained or referred to on a daily basis:
 
 ||||  
+****
 |Business Design Canvas|User Personas|Value Proposition Canvas|  
 |The Product Vision|Feature Roadmap|Definition of Done|  
 |Product Backlog|Epics, Themes, User Stories and Sub-tasks|KanBan or Scrum board (Trello, Jira)|  
