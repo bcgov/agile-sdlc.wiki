@@ -9,16 +9,16 @@
 > These wiki sites are experimenting with various approaches for sharing this information:   
    >   •	https://github.com/bcgov/tfrs/wiki/   
    >   •	https://github.com/bcgov/gwells/wiki/    
-
-> In some cases there have been other repos created to store best practices and learning that are more general to all teams. Here are some examples:
+>
+> In some cases there have been other repos created to store best practices and learning that are more general to all teams. Here are some examples:  
    >   •	https://github.com/bcgov/agile-sdlc/wiki  
 > 
-> Another example of efforts to establish best practices and promote learning is the creation of the application DMOD “Document Management Onboarding Demo” which is solving how an application running in the OpenShift environment can utilize ISSS common components and authorization through WebADE  
-   >   •	https://github.com/bcgov/csnr-dmod/  
+> Another example of efforts to establish best practices and promote learning is the creation of the application DMOD “Document Management Onboarding Demo” which is solving how an application running in the OpenShift environment can utilize ISSS common components and authorization through WebADE   
+   >   •	https://github.com/bcgov/csnr-dmod/   
 > 
-> The bcGov github repo contains other repos that published as reusable components or best practices. Two examples are:
-   >   •	https://github.com/bcgov/Gov-2.0-Bootstrap-Skeleton
-   >   •	https://github.com/bcgov/BC-Policy-Framework-For-GitHub 
+> The bcGov github repo contains other repos that published as reusable components or best practices. Two examples are:  
+   >   •	https://github.com/bcgov/Gov-2.0-Bootstrap-Skeleton  
+   >   •	https://github.com/bcgov/BC-Policy-Framework-For-GitHub   
 2.	Agile vs. Waterfall: If we applied the set of tools and time management principles to waterfall development as we have to agile, would we not see a difference in cost of software development of waterfall?
 Agile methodologies definitely employ the use of tools and principles that could be helpful to other software development methodologies. Some examples of some principles that waterfall project would benefit from include the following:
 •	delivering smaller projects, 
