@@ -27,9 +27,10 @@ Agile methodologies definitely employ the use of tools and principles that could
 I would also argue that the tools and principles used in agile only create minor improvements to team performance. It is the culture created by how those tools and principles are employed that creates the opportunity to have major leaps in team effectiveness. These leaps occur as teams become user focused and commit to adapting to change.
 3.	Is there a minimum standard for documentation with development under DevOps? Is it saved in some readily accessible, persistent format (i.e. PDF, TXT, CSV)? Seems that this could be a concern for succession  planning...
 The Scrum and the DevOps environment that has been implemented and supported in the Continuous Improvement Lab is slightly different for each team but close enough that we could answer generically for all projects. 
-To give you an idea of the documentation that is required in order to be successful in delivering working software every two weeks, I have compiled the follow list of artifacts, documentation, metrics and deliverables that are regularly produced, maintained or referred to on a daily basis:
+To give you an idea of the documentation that is required in order to be successful in delivering working software every two weeks, I have compiled the follow list of artifacts, documentation, metrics and deliverables that are regularly produced, maintained or referred to on a daily basis:  
 
-| --- | --- | --- |  
+| | | |  
+| --- | --- | --- |   
 |Business Design Canvas|User Personas|Value Proposition Canvas|  
 |The Product Vision|Feature Roadmap|Definition of Done|  
 |Product Backlog|Epics, Themes, User Stories and Sub-tasks|KanBan or Scrum board (Trello, Jira)|  
