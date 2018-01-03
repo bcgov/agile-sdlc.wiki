@@ -104,15 +104,18 @@ http://w.davidfrico.com/rico08b.pdf
 13.	Based on the Agile roles who is responsible to ensure the objectives and outcomes in the business case are met (who manages that)?
 Product Owner1 (Agile Role) is accountable, and team members are responsible to deliver working code that meets the quality standards that have been set forth
 See the Scrum Guide: page 6, http://scrumguides.org/docs/scrumguide/v2017/2017-Scrum-Guide-US.pdf#zoom=100 
-14.	How do you promote reuse? Code reuse, pattern reuse, microservices reuse...
-Currently word of mouth, but there are Guild meetings that are forming. Lunch and Learns are helping.
-Code sharing is happening now. Examples:
-•	https://github.com/bcgov/Gov-2.0-Bootstrap-Skeleton An HTML5/CSS3/Bootstrap skeleton to accompany the gov.bc.ca. Developer's Guide.
-•	https://github.com/bcdevops/BDDStack a framework for doing automated functional testing
-•	https://github.com/bcdevops/minio Open source object storage server (compatible with S3)
-•	https://github.com/bcgov/MyGovBC-notification-server Notification microservice
-•	https://github.com/bcgov/MyGovBC-CAPTCHA-Service A microservice for validating CAPTCHA and providing a token for non-robot assurance
-•	https://github.com/bcgov/MyGovBC-CAPTCHA-Widget An angularjs 2-4 component for displaying the CAPTCHA to the user and calling the service for validation
+14.	**How do you promote reuse? Code reuse, pattern reuse, microservices reuse...**  
+> Currently word of mouth, but there are Guild meetings that are forming. Lunch and Learns are helping.  
+> Code sharing is happening now. Examples:   
+| URL | Description |
+| --- | --- |
+|https://github.com/bcgov/Gov-2.0-Bootstrap-Skeleton |An HTML5/CSS3/Bootstrap skeleton to accompany the gov.bc.ca. Developer's Guide.|
+|https://github.com/bcdevops/BDDStack |a framework for doing automated functional testing|
+|https://github.com/bcdevops/minio |Open source object storage server (compatible with S3)|
+|https://github.com/bcgov/MyGovBC-notification-server |Notification microservice|
+|https://github.com/bcgov/MyGovBC-CAPTCHA-Service |A microservice for validating CAPTCHA and providing a token for non-robot assurance|  
+|https://github.com/bcgov/MyGovBC-CAPTCHA-Widget |An angularjs 2-4 component for displaying the CAPTCHA to the user and calling the service for validation|  
+
 15.	Since the agile team at CSI have limited lifespan, what is the process for transfer of knowledge and capabilities building within the operations team (custodians of code)?
 Teams are meant to be permanent and
 Teams are meant to be Cross functional to decrease the risk of changes in team members
