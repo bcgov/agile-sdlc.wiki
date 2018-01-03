@@ -39,8 +39,8 @@ To give you an idea of the documentation that is required in order to be success
 |Product Backlog|Epics, Themes, User Stories and Sub-tasks|KanBan or Scrum board (Trello, Jira)|  
 |Story Points|User Story Labels|Acceptance Criteria|  
 |Sprint Backlogs|Velocity|Release Burn-down Chart|  
-|Sprint Burn-down Charts |Traceability link (user story to a github code commit)|Low fidelity wireframes|  
-|Hi fidelity wireframes |Deployment Diagram  |Product prototype for Usability testing|  
+|Sprint Burn-down Charts |Traceability link (user story to a github code commit)|Low fidelity prototypes|  
+|Hi fidelity prototypes|Deployment Diagram|Product prototype for Usability testing|  
 |GitHub Readme |GitHub Wiki|Database Schema |  
 |Static Code Analysis Report|Code Quality Report|Automated Unit Tests|  
 |Testing Code Coverage|Deployment Pipeline Logs|Automated Functional Tests (Validation)|  
