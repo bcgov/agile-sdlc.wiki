@@ -107,6 +107,7 @@ See the Scrum Guide: page 6, http://scrumguides.org/docs/scrumguide/v2017/2017-S
 14.	**How do you promote reuse? Code reuse, pattern reuse, microservices reuse...**  
 > Currently word of mouth, but there are Guild meetings that are forming. Lunch and Learns are helping.  
 > Code sharing is happening now. Examples:   
+
 | URL | Description |
 | --- | --- |
 |https://github.com/bcgov/Gov-2.0-Bootstrap-Skeleton |An HTML5/CSS3/Bootstrap skeleton to accompany the gov.bc.ca. Developer's Guide.|
