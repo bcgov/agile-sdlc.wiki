@@ -29,20 +29,20 @@ I would also argue that the tools and principles used in agile only create minor
 The Scrum and the DevOps environment that has been implemented and supported in the Continuous Improvement Lab is slightly different for each team but close enough that we could answer generically for all projects. 
 To give you an idea of the documentation that is required in order to be successful in delivering working software every two weeks, I have compiled the follow list of artifacts, documentation, metrics and deliverables that are regularly produced, maintained or referred to on a daily basis:
 
-||||
-|Business Design Canvas|User Personas|Value Proposition Canvas|
-|The Product Vision|Feature Roadmap|Definition of Done|
-|Product Backlog|Epics, Themes, User Stories and Sub-tasks|KanBan or Scrum board (Trello, Jira)|
-|Story Points|User Story Labels|Acceptance Criteria|
-|Sprint Backlogs|Velocity|Release Burn-down Chart|
-|Sprint Burn-down Charts |Traceability link (user story to a github code commit)|Low fidelity wireframes|
-|Hi fidelity wireframes |Deployment Diagram  |Product prototype for Usability testing|
-|GitHub Readme |GitHub Wiki|Database Schema |
-|Static Code Analysis Report|Code Quality Report|Automated Unit Tests|
-|Testing Code Coverage|Deployment Pipeline Logs|Automated Functional Tests (Validation)|
-|Functional Test Reports|User Tests for Usability |Health Check (liveliness, anomalies)|
-|Automated non-Functional testing (performance, responsiveness)|Analytics (Monitoring)|Training Plan (wiki, helptext, videos)|
-|Helpdesk documentation|Data Classification|Privacy Impact Assessment|
+||||  
+|Business Design Canvas|User Personas|Value Proposition Canvas|  
+|The Product Vision|Feature Roadmap|Definition of Done|  
+|Product Backlog|Epics, Themes, User Stories and Sub-tasks|KanBan or Scrum board (Trello, Jira)|  
+|Story Points|User Story Labels|Acceptance Criteria|  
+|Sprint Backlogs|Velocity|Release Burn-down Chart|  
+|Sprint Burn-down Charts |Traceability link (user story to a github code commit)|Low fidelity wireframes|  
+|Hi fidelity wireframes |Deployment Diagram  |Product prototype for Usability testing|  
+|GitHub Readme |GitHub Wiki|Database Schema |  
+|Static Code Analysis Report|Code Quality Report|Automated Unit Tests|  
+|Testing Code Coverage|Deployment Pipeline Logs|Automated Functional Tests (Validation)|  
+|Functional Test Reports|User Tests for Usability |Health Check (liveliness, anomalies)|  
+|Automated non-Functional testing (performance, responsiveness)|Analytics (Monitoring)|Training Plan (wiki, helptext, videos)|  
+|Helpdesk documentation|Data Classification|Privacy Impact Assessment|  
 
 4.	How does Agile / DevOps fit into our architecture / standards, does it follow standards or is it exempt? 
 Existing standards are for Mode 1 projects. Projects like ISSS where they have a long lead time, know their requirements up front, and are more “life and limb”
