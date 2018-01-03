@@ -132,7 +132,7 @@ Return on Investment for the process of Agile versus Waterfall:**
 > Currently word of mouth, but there are Guild meetings that are forming. Lunch and Learns are helping.  
 > Code sharing is happening now. Examples:   
 
-| URL | Description |
+| Repository | Description |
 | --- | --- |
 |https://github.com/bcgov/Gov-2.0-Bootstrap-Skeleton |An HTML5/CSS3/Bootstrap skeleton to accompany the gov.bc.ca. Developer's Guide.|
 |https://github.com/bcdevops/BDDStack |a framework for doing automated functional testing|
