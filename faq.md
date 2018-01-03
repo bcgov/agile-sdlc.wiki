@@ -83,21 +83,22 @@ The principles and outcomes that the architecture and standards sought to achiev
 > Like a beautiful garden…
 > 
 > Technologies are selected by convergence on things that work and which have momentum in the industry.  Use of open source software is preferred. There are some core technologies that every product deployed in the DexEx OpenShift environment employs. 
-     •	4 OpenShift Project Environments are setup for each Product (Dev, Test, Prod, Tools)
-     •	The Red Hat OpenShift Container Platform (link: https://www.openshift.com/container-platform/)
-     •	Installed on an HPAS server cluster in Calgary and Kamloops (20 some odd servers in the cluster)
-     •	Each Project Environment will be used to run Services, Routes and Pods and the links between them
-     •	The various components of your applications are checked for quality, built and unit tested, deployed and functional tested, and then smoke tested and tagged after deployment. This step is orchestrated using the “Tools” project environment. An example Tools environment contains the following:
-          o	Jenkins (running as a service) is used to orchestrate all the automation
-          o	SonarQube (running as a service) is used to run various types of testing
-          o	PostGres SonarQube (running as a service) is the database for the SonarQube application
-          o	The Jenkins and SonarQube services both have a Route (a URL) setup for each of them 
-          o	A link is created between the SonarQube service and the PostGres SonarQube service
-          o	Each Project environment has access to a Registry of shared resources in our Pathfinder instance of OpenShift.  These shared resources can be used (or customized and included in the tools project to be used) by Jenkins to complete various tasks such as 
-               	Unit testing
-               	Code quality checking
-               	Source code building and tagging
-               	Functional testing
+- 4 OpenShift Project Environments are setup for each Product (Dev, Test, Prod, Tools)
+- The Red Hat OpenShift Container Platform (link: https://www.openshift.com/container-platform/)
+- Installed on an HPAS server cluster in Calgary and Kamloops (20 some odd servers in the cluster)
+- Each Project Environment will be used to run Services, Routes and Pods and the links between them
+- The various components of your applications are checked for quality, built and unit tested, deployed and functional tested, and then smoke tested and tagged after deployment. This step is orchestrated using the “Tools” project environment. An example Tools environment contains the following:
+     - Jenkins (running as a service) is used to orchestrate all the automation
+     - SonarQube (running as a service) is used to run various types of testing
+     - PostGres SonarQube (running as a service) is the database for the SonarQube application
+     - The Jenkins and SonarQube services both have a Route (a URL) setup for each of them 
+     - A link is created between the SonarQube service and the PostGres SonarQube service
+     - Each Project environment has access to a Registry of shared resources in our Pathfinder instance of OpenShift.  
+     These shared resources can be used (or customized and included in the tools project to be used) by Jenkins to complete various tasks such as 
+          - Unit testing
+          - Code quality checking
+          - Source code building and tagging
+          - Functional testing
 
 10.	**Is Agile only for systems development or can it be used to streamline processes that might not involve a system?**  
 
@@ -140,8 +141,10 @@ Return on Investment for the process of Agile versus Waterfall:**
 |https://github.com/bcgov/MyGovBC-CAPTCHA-Service |A microservice for validating CAPTCHA and providing a token for non-robot assurance|  
 |https://github.com/bcgov/MyGovBC-CAPTCHA-Widget |An angularjs 2-4 component for displaying the CAPTCHA to the user and calling the service for validation|  
 
-15.	Since the agile team at CSI have limited lifespan, what is the process for transfer of knowledge and capabilities building within the operations team (custodians of code)?
-Teams are meant to be permanent and
-Teams are meant to be Cross functional to decrease the risk of changes in team members
-Each sprint the documentation is updated to reflect the current version of the software.
-Working on maturing the “Ops” part of DevOps and moving that capability into the skills of the teams
+15.	**Since the agile team at CSI have limited lifespan, what is the process for transfer of knowledge and capabilities building within the operations team (custodians of code)?**  
+
+> Teams are meant to be permanent and cross functional to decrease the risk when changes in team members occur.  
+> 
+> Each sprint the documentation is updated to reflect the current version of the software.  
+> 
+> Working on maturing the “Ops” part of DevOps and moving that capability into the skills of the teams
