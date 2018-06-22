@@ -14,12 +14,9 @@ The purpose of the this wiki is not to recreate the many good sources of documen
 
 # [[Inception / Warm Up Phase: Project Initiation|inception-phase]]
 
-# [[Construction Iterations|construction-phase]]
+# [[Construction Iterations: Where SCRUM Happens!|construction-phase]]
 
 # [[Retirement (It's not what you think!)|retirement-phase]]
 
-# Reference Materials: 
-1. 
-2. 
-3. [[Agile-Resources]]
+# [[Agile-Resources]]
 
