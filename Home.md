@@ -8,7 +8,7 @@ The purpose of the this wiki is not to recreate the many good sources of documen
 > [[Background Material]]   
 > [[Maturity Framework]]  
 
-# Agile Phases:
+# Agile Software Development LifeCycle Phases:
 ## [[Concept:  Dream Big!|Agile-Phase-1:-concept]]
 
 ## [[Inception:  Warm Up Time!|Agile-Phase-2:-inception]]
