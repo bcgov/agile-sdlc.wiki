@@ -9,9 +9,9 @@ The purpose of the this wiki is not to recreate the many good sources of documen
 > [[Maturity Framework]]  
 
 # Agile Phases:
-## [[Concept: Pre-Project Planning|Agile-Phase-1:-concept]]
+## [[Concept: Dream Big!|Agile-Phase-1:-concept]]
 
-## [[Inception / Warm Up Phase: Project Initiation|Agile-Phase-2:-inception]]
+## [[Inception: Warm Up Time!|Agile-Phase-2:-inception]]
 
 ## [[Construction: Where SCRUM Happens!|Agile-Phase-3:-construction]]
 
