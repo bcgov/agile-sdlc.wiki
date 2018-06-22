@@ -8,16 +8,8 @@ The purpose of the this wiki is not to recreate the many good sources of documen
 > [[Background Material]]   
 > [[Features of this Guide]]  
 > [[Behavioural Changes]]  
+> [[Maturity Framework]]  
 
-## Behavioural Changes
-This guide should support your efforts to:
-* Improve the maturity of your team in Continuous Service Improvement
-* Speed up the time for on-boarding new team members
-* Enable the team to achieve the desired the level of discipline
-* Make transparent the approach for implementing Agile Development projects
-* Support the hypothesis and experimentation to evolve the approach for implementing your agile project
-
-> [[Maturity Framework]]
 ### Maturity Framework
 For the Organization as well as the Product team. Separate assessment of the maturity will help.  
 
