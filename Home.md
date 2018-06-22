@@ -5,6 +5,7 @@ _A Guided Approach for Agile Development Teams_
 The purpose of the this wiki is not to recreate the many good sources of documentation on the various aspects of Agile development. Rather it is meant to answer the many questions that a new Agile Development team will have as the make the transition from doing traditional waterfall projects over to an agile approach.  
 > [[Team self assessment questions|questions-to-ask-when-you-are-a-new-agile-team]]  
 > [[Frequently Ask Questions|faq]]
+> [[Background Material]]  
 
 ## Background Material
 There's lots to read. Here's a few good places to start
@@ -23,7 +24,7 @@ There's lots to read. Here's a few good places to start
 |[LeSS](https://less.works/less/framework/index.html)|A framework for how to scale Scrum|The LeSS Company B.V.|
 |[Agile Lifecycle](http://www.ambysoft.com/essays/agileLifecycle.html)|How the Agile Manifesto, Test-Driven Design (TDD), database refactoring, and agile change management all fit together|Scott W. Ambler|
 
-
+> [[Features of this Guide]]
 This guide intends to provide the following functionality:  
 
 |**Function**|**Description**|
@@ -40,6 +41,7 @@ This guide intends to provide the following functionality:
 ||Suggest templates, tools, processes, and standards that can support the production of valuable working code|
 ||Demonstrate the alignment of various artefacts to the outcome required by the project|
 
+> [[Behavioural Changes]]
 ## Behavioural Changes
 This guide should support your efforts to:
 * Improve the maturity of your team in Continuous Service Improvement
@@ -48,6 +50,7 @@ This guide should support your efforts to:
 * Make transparent the approach for implementing Agile Development projects
 * Support the hypothesis and experimentation to evolve the approach for implementing your agile project
 
+> [[Maturity Framework]]
 ### Maturity Framework
 For the Organization as well as the Product team. Separate assessment of the maturity will help.  
 
@@ -64,7 +67,8 @@ For the Organization as well as the Product team. Separate assessment of the mat
 |Review||||||
 |Lean||||||
 
-# Concept Phase: Pre-Project Planning
+
+# [[Concept Phase: Pre-Project Planning|concept-phase]]
 ## Conduct Service Design 
 ### Purpose
 To research the user journey towards a given outcome, examining both digital and non-digital touch points.  
@@ -119,15 +123,15 @@ To define the business opportunity and quickly produce something of value
 * Project Principles  
 * Product Roadmap  
 
-# Inception / Warm Up Phase: Project Initiation
+# [[Inception / Warm Up Phase: Project Initiation|inception-phase]]
 ## Project Sponsorship
-Purpose: 'tbd'  
+Purpose:  
 * Garnering project support  
 * Project funding  
 * Form the Agile team    
 
 ## Agile DevOps Processes and Tools
-Purpose: 'tbd'
+Purpose:
 **Artefacts:**
 * Establish Team Collaboration channels (e.g. Slack channel on https://devopspathfinder.gov.bc.ca)
 * Set up Documentation Repository (e.g. Public: Github Wiki on your code repository, Private: Confluence, SharePoint)  
