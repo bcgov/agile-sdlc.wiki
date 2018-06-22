@@ -121,13 +121,13 @@ To define the business opportunity and quickly produce something of value
 
 # Inception / Warm Up Phase: Project Initiation
 ## Project Sponsorship
-Purpose: <tbd>  
+Purpose: 'tbd'  
 * Garnering project support  
 * Project funding  
 * Form the Agile team    
 
 ## Agile DevOps Processes and Tools
-Purpose: <tbd>  
+Purpose: 'tbd'
 **Artefacts:**
 * Establish Team Collaboration channels (e.g. Slack channel on https://devopspathfinder.gov.bc.ca)
 * Set up Documentation Repository (e.g. Public: Github Wiki on your code repository, Private: Confluence, SharePoint)  
@@ -139,7 +139,7 @@ Purpose: <tbd>
 > Architecture Strategy  
 
 ## DevOps Tool-chain (Prepare a Development Environment)
-Purpose: <tbd>  
+Purpose: 'tbd'  
 ### Configure Deployment Pipeline Features
 | Feature | Notes |
 | --- | --- | 
@@ -175,11 +175,23 @@ Purpose: <tbd>
 * Burn down chart using the gross and net velocity to give a date range  
 
 # Construction Iterations
-## Requirements, Design, Development and Testing
-### Purpose
-To 
+## Design
+### Purpose  
+Each feature needs to be visually and technical designed so that you can collect early feedback from users and adapt to their needs. 
+
+## Development
+### Purpose  
+Features that will provide value to users are broken down into small user stories, coded, documented and reviewed in order to ensure that the team is delivering high quality working software.
+
+## Integration
+### Purpose  
+Developed software is continuously integrated with the rest of the system using automated testing, static code analysis, and functional testing. 
+
+## Deployment  
+### Purpose  
+Features are deployed as soon as they are done to Production to get rapid user feedback.  If the Product Owner doesn't want a feature to be made available to users, the code is still deployed to Production with the feature toggled off.
   
-### Tools
+## Construction Tools
 * [Behavior Driven Development](https://en.wikipedia.org/wiki/Behavior-driven_development) 
 * Low Fidelity Mockups for rapid user feedback and design  
 * Description of the Data, logical data model  
@@ -193,6 +205,11 @@ To
 * Custom API Specification & System Functions development  
 * Automated Integration Tests (ensure that APIs function)  
 * Functional Tests  
+
+# Retirement
+## Purpose  
+Ongoing user feedback and analytics can be used to monitor the value of product features, collect any defects and ensure that it continues to provide value to the users.
+Once that feature reaches a point where it is shown for various reasons to no longer provide value, then that feature can be retired. The retirement phase should be ongoing from the moment you build your first mock up.
 
 
 Reference Materials: 
