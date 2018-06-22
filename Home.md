@@ -10,7 +10,7 @@ The purpose of the this wiki is not to recreate the many good sources of documen
 > [[Behavioural Changes]]  
 > [[Maturity Framework]]  
 
-# [[Concept Phase: Pre-Project Planning|concept-phase|Agile-Phase-1:-Concept]]
+# [[Concept Phase: Pre-Project Planning|Agile-Phase-1:-concept]]
 
 # [[Inception / Warm Up Phase: Project Initiation|Agile-Phase-2:-inception]]
 
