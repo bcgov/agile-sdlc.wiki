@@ -106,7 +106,7 @@ The principles and outcomes that the architecture and standards sought to achiev
 
 11.	**Are sessions held where projects are showcased?**  
 
-> Yes, lunch and learns occur periodically. Contact Brooke Finnigan  
+> Yes, lunch and learns occur periodically. Follow the "[BC Gov CSI Lab](https://www.linkedin.com/company/bc-gov-csi-lab/)" on LinkedIn  
 
 12.	**I'd like to understand the ROI in terms of staff time and benefit to the public
 Return on Investment for the process of Agile versus Waterfall:**  
@@ -137,7 +137,7 @@ Return on Investment for the process of Agile versus Waterfall:**
 |https://github.com/bcgov/Gov-2.0-Bootstrap-Skeleton |An HTML5/CSS3/Bootstrap skeleton to accompany the gov.bc.ca. Developer's Guide.|
 |https://github.com/bcdevops/BDDStack |a framework for doing automated functional testing|
 |https://github.com/bcdevops/minio |Open source object storage server (compatible with S3)|
-|https://github.com/bcgov/MyGovBC-notification-server |Notification microservice|
+|https://bcgov.github.io/MyGovBC-notification-server/ |Notification microservice|
 |https://github.com/bcgov/MyGovBC-CAPTCHA-Service |A microservice for validating CAPTCHA and providing a token for non-robot assurance|  
 |https://github.com/bcgov/MyGovBC-CAPTCHA-Widget |An angularjs 2-4 component for displaying the CAPTCHA to the user and calling the service for validation|  
 
