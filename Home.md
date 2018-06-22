@@ -8,13 +8,14 @@ The purpose of the this wiki is not to recreate the many good sources of documen
 > [[Background Material]]   
 > [[Maturity Framework]]  
 
-# [[Concept Phase: Pre-Project Planning|Agile-Phase-1:-concept]]
+# Agile Phases:
+## [[Concept: Pre-Project Planning|Agile-Phase-1:-concept]]
 
-# [[Inception / Warm Up Phase: Project Initiation|Agile-Phase-2:-inception]]
+## [[Inception / Warm Up Phase: Project Initiation|Agile-Phase-2:-inception]]
 
-# [[Construction Iterations: Where SCRUM Happens!|Agile-Phase-3:-construction]]
+## [[Construction: Where SCRUM Happens!|Agile-Phase-3:-construction]]
 
-# [[Retirement (It's not what you think!)|Agile-Phase-4:-retirement]]
+## [[Retirement (It's not what you think!)|Agile-Phase-4:-retirement]]
 
 # [[Agile-Resources]]
 
