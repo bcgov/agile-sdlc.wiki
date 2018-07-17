@@ -8,7 +8,7 @@ However, when you sit down to write it, you find that you stil have to create ev
 * What should the outcomes be of having an agile sdlc?
 * What is the most important goal for you in your role?
 * What are the outcomes of the [[Concept Phase|Agile-Phase-1:-concept]]?
-* What are the outcomes of the [[Initiation Phase|Agile-Phase-2:-initiation]]?
+* What are the outcomes of the [[Inception Phase|Agile-Phase-2:-inception]]?
 * What are the outcomes of the [[Construction Phase|Agile-Phase-3:-construction]]?
 * What are the outcomes of the [[Retirement Phase|Agile-Phase-4:-retirement]]?
 # Tools
