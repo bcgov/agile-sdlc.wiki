@@ -14,7 +14,10 @@ However, when you sit down to write it, you find that you stil have to create ev
 * What are the outcomes of the [[Retirement Phase|Agile-Phase-4:-retirement]]?
 # Tools
 * What information shows up on a product roadmap?  
-> **STUDY TOPIC**: Since neither Agile or Scrum provide you will a template for what a Product Roadmap is, you are going to have to bang your head against the wall trying to figure out what your's should look like and what tool to use to build it.  I suggest that you first learn the difference between a Product Roadmap and a Release Plan.
+> **STUDY TOPIC**: Since neither Agile or Scrum provide you will a template for what a Product Roadmap is, you will inevitably find yourself banging your head against the wall trying to figure out what your's should look like and what tool to use to build it.  I suggest that you first learn the difference between a Product Roadmap and a Release Plan.  
+The Product Roadmap, if done correctly, will help convey the medium to long-term strategy you plan to use to achieve a certain set of goals.  
+The Release Plan, will provide you with the short term plan for executing the implementation of one or more product features or epics.  
+Both the Product Roadmap and the Release Plan will help your team refine the backlog to focus on the product outcomes and goals, and to assist the product owner in their responsibility to prioritize the work.
 * What sort of documentation would you need to help you achieve success in your role?
 * What types of tools do want to get more value out of?
 * How should teams collaborate?
