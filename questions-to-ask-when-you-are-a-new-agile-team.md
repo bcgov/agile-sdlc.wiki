@@ -7,10 +7,10 @@ However, when you sit down to write it, you find that you stil have to create ev
 # Outcomes:
 * What should the outcomes be of having an agile sdlc?
 * What is the most important goal for you in your role?
-* What are the outcomes of the [[Concept Phase|?]]?
-* What are the outcomes of the [[Initiation Phase|?]]?
-* What are the outcomes of the [[Construction Phase|?]]?
-* What are the outcomes of the [[Retirement Phase|?]]?
+* What are the outcomes of the [[Concept Phase|Agile-Phase-1:-concept]]?
+* What are the outcomes of the [[Initiation Phase|Agile-Phase-2:-initiation]]?
+* What are the outcomes of the [[Construction Phase|Agile-Phase-3:-construction]]?
+* What are the outcomes of the [[Retirement Phase|Agile-Phase-4:-retirement]]?
 # Tools
 * What information shows up on a product roadmap?
 * What sort of documentation would you need to help you achieve success in your role?
