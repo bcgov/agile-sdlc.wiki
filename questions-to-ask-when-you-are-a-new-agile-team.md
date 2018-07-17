@@ -16,8 +16,7 @@ However, when you sit down to write it, you find that you stil have to create ev
 * What information shows up on a product roadmap?  
 > **STUDY TOPIC**: "_[[Product Roadmap vs Release Plan]]_"  
 * What sort of documentation would you need to help you achieve success in your role?  
-> **STUDY TOPIC**: _"Living Documentation"_ - You should expect the documentation that you produce while doing Agile product management to differ greatly from documentation required in a waterfall SDLC.  This is largely due to the 2nd and 3rd core values stated in the [Agile Manifesto](http://agilemanifesto.org/). If done correctly you will produce documentation that is linked to versioned code or dynamically generated using [[documentation tools]].  Your documentation is living if it reflects the currently implemented release of software.  
-     A list of requirements, a workflow diagram, a database model, all of these can be produced as static documents that the developers work towards implementing as they have been written. If these documents remains as they did before the developers implemented them, then they are no longer living documentation and their value quickly diminishes. If the developers produced documentation as they developed so that automated tools could display what was implemented, then those statics documents will have come to life and can be replaced with documentation that forms a valuable part of the product.  
+> **STUDY TOPIC**: _"[[Living Documentation]]"_  
 * What types of tools do want to get more value out of?
 * What tools will the team use to collaborate?
 * What tools will the team use to manage the backlog of user stories?
