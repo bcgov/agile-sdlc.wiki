@@ -7,13 +7,14 @@ However, when you sit down to write it, you find that you stil have to create ev
 # Outcomes:
 * What should the outcomes be of having an agile sdlc?  
 > **STUDY TOPIC**:  Learn the difference between outcomes and outputs.  If the team doesn't have a clear understanding of the goal of the items that are in the backlog, it will be difficult to identify your product outcomes and you will find that your team is just busy producing outputs.
-* What is the most important goal for you in your [role|https://www.scrumalliance.org/agile-resources/scrum-roles-demystified]?
+* What is the most important goal for you in your [role](https://www.scrumalliance.org/agile-resources/scrum-roles-demystified)?
 * What are the outcomes of the [[Concept Phase|Agile-Phase-1:-concept]]?
 * What are the outcomes of the [[Inception Phase|Agile-Phase-2:-inception]]?
 * What are the outcomes of the [[Construction Phase|Agile-Phase-3:-construction]]?
 * What are the outcomes of the [[Retirement Phase|Agile-Phase-4:-retirement]]?
 # Tools
-* What information shows up on a product roadmap?
+* What information shows up on a product roadmap?  
+> **STUDY TOPIC**: Since neither Agile or Scrum provide you will a template for what a Product Roadmap is, you are going to have to bang your head against the wall trying to figure out what your's should look like and what tool to use to build it.  I suggest that you first learn the difference between a Product Roadmap and a Release Plan.
 * What sort of documentation would you need to help you achieve success in your role?
 * What types of tools do want to get more value out of?
 * How should teams collaborate?
