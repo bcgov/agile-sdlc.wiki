@@ -1,7 +1,7 @@
 For the Organization as well as the Product team.  
 It is recommended that teams do an initial assessment of their maturity and then reassess over time to review their progress.  The sample below is not meant to just be implemented. You should decide on the criteria that you want to evaluate and then determine the levels and definitions of what those levels look like.
 
-Basic Sample:
+Basic Sample:  
 |Level|3 Advanced|2 Mature|1 Evolving|0 Basic|-1 :( |  
 |---|---|---|---|---|---|  
 |Category|organization has been structure around product teams and is practicing at scale|multiple teams exists and are collaborating together|A team exists that is starting to practice it|learning about it|Not doing|  
