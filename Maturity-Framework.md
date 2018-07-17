@@ -5,7 +5,7 @@ Basic Sample:
 
 |Level|3 Advanced|2 Mature|1 Evolving|0 Basic|-1 :( |  
 |---|---|---|---|---|---|  
-|Category|organization has been structure around product teams and is practicing at scale|multiple teams exists and are collaborating together|A team exists that is starting to practice it|learning about it|Not doing|  
+|Category|organization has been structure around product teams and is practicing this at scale|multiple teams exists and are collaborating about it|A team exists that is starting to practice it|learning about it|Not doing|  
 |Agile||||||  
 |Lean||||||  
 |Scrum||||||  
