@@ -6,7 +6,7 @@ However, when you sit down to write it, you find that you stil have to create ev
 
 # Outcomes:
 * What should the outcomes be of having an agile sdlc?  
-> Study:  Learn the difference between outcomes and outputs.  If the team doesn't have a clear understanding of the goal of the items that are in the backlog, it will be difficult to identify your product outcomes and you will find that your team is just busy producing outputs.
+> **STUDY TOPIC**:  Learn the difference between outcomes and outputs.  If the team doesn't have a clear understanding of the goal of the items that are in the backlog, it will be difficult to identify your product outcomes and you will find that your team is just busy producing outputs.
 * What is the most important goal for you in your [role|https://www.scrumalliance.org/agile-resources/scrum-roles-demystified]?
 * What are the outcomes of the [[Concept Phase|Agile-Phase-1:-concept]]?
 * What are the outcomes of the [[Inception Phase|Agile-Phase-2:-inception]]?
