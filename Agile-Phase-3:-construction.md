@@ -17,7 +17,7 @@ Features are deployed as soon as they are done to Production to get rapid user f
 ## Construction Tools
 * [Behavior Driven Development](https://en.wikipedia.org/wiki/Behavior-driven_development) 
 * Low Fidelity Mockups for rapid user feedback and design  
-* Description of the Data, logical data model  
+* Description of the Data, logical data model (See [Living-Documentation])  
 * High Fidelity Mockups to clarify the Definition of Done for a feature  
 * Data Model Development (Spreadsheet for logical model)  
 * Behavior Driven Development (BDD) Scenarios, (Tests)  
