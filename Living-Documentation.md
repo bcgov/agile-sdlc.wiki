@@ -16,6 +16,6 @@ One approach to living these values is to produce documentation that is linked t
    
 > Your documentation is living if it reflects the currently implemented release of software.  
 
-A list of requirements, a workflow diagram, a database model, all of these can be produced as static documents that the developers work towards implementing as they have been written. If these documents remains as they did before the developers implemented them, then they are no longer living documentation and their value quickly diminishes. If the developers produced documentation as they developed so that automated tools could display what was implemented, then those statics documents will have come to life and can be replaced with documentation that forms a valuable part of the product.  
+A list of requirements, a workflow diagram, a database model, all of these can be produced as static documents that the developers work towards implementing as they have been written. If these documents remains as they did before the developers implemented them, then they are no longer living documentation and their value quickly diminishes. If the developers produce documentation as they develop so that automated tools display what is being implemented, then those static documents can be replaced with documentation that forms a valuable part of the product.  
 
 See also the "**[[Living Documentation Framework]]**"
