@@ -7,7 +7,7 @@ Purpose:
 ## Agile DevOps Processes and Tools
 Purpose:
 **Artefacts:**
-* Establish Team Collaboration channels (e.g. Slack channel on https://devopspathfinder.gov.bc.ca)
+* Establish Team Collaboration channels (e.g. Rocket Chat channel on https://chat.developer.gov.bc.ca/channel/rocketchat-help)
 * Set up Documentation Repository (e.g. Public: Github Wiki on your code repository, Private: Confluence, SharePoint)  
 
 
@@ -28,7 +28,7 @@ Purpose:  Prepare a Development Environment that supports CI/CD
 | Functional Tests | each test scenario template will be run, each having many test permutations |
 | Code Testing Coverage Report | will show what lines of code the tests are activating |
 | Code Complexity Analysis | an assessment of the code |
-| Code Security Scan | displays bugs and errors to be adressed |
+| Code Security Scan | displays bugs and errors to be addressed |
 | Data Model Inspection | shows reports of the tables, columns, relationships, constraints |
 
 #### Deployment Pipeline Tools
